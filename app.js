@@ -3,9 +3,9 @@
 // It also implements localStorage functionality to persist tasks across sessions.
 
 document.addEventListener('DOMContentLoaded', () => {
-    const taskInput = document.getElementById('task-input');
-    const addTaskButton = document.getElementById('add-task-button');
-    const taskList = document.getElementById('task-list');
+    const taskInput = document.getElementById('taskInput');
+    const addTaskButton = document.getElementById('addTaskButton');
+    const taskList = document.getElementById('taskList');
 
     let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
 
